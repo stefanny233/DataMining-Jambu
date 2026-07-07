@@ -60,10 +60,9 @@ const App = () => {
             textCls = "text-danger";
             eduHtml = (
               <div className="card border-danger bg-light-danger shadow-sm p-3 mt-3">
-                <h6 className="fw-bold text-danger mb-2"><i className="fa-solid fa-triangle-exclamation me-2"></i> Peringatan Kesehatan: Tidak Layak Konsumsi!</h6>
+                <h6 className="fw-bold text-danger mb-2"><i className="fa-solid fa-triangle-exclamation me-2"></i> Health Warning: Unfit for Consumption!</h6>
                 <p className="small text-muted mb-0">
-                  Buah jambu air telah membusuk. Mengonsumsi buah busuk berisiko tinggi menyebabkan kontaminasi bakteri, infeksi pencernaan, diare, ataupun kram perut karena toksin jamur. Sangat dianjurkan untuk segera dibuang atau dijadikan pupuk organik tanaman.
-                </p>
+                 The water apple has rotted. Consuming rotten fruit carries a high risk of bacterial contamination, digestive infections, diarrhea, or abdominal cramps caused by fungal toxins. It is strongly recommended to discard it immediately or use it as organic plant fertilizer.                </p>
               </div>
             );
           } else if (data.label === 1) {
@@ -72,15 +71,15 @@ const App = () => {
             textCls = "text-success";
             eduHtml = (
               <div className="card border-success bg-light-success shadow-sm p-3 mt-3">
-                <h6 className="fw-bold text-success mb-2"><i className="fa-solid fa-circle-check me-2"></i> Kondisi Sempurna: Sangat Layak Konsumsi!</h6>
+                <h6 className="fw-bold text-success mb-2"><i className="fa-solid fa-circle-check me-2"></i> Perfect Condition: Highly Suitable for Consumption!</h6>
                 <p className="small text-muted mb-2">
-                  Buah berada di tingkat kematangan optimal, kaya akan hidrasi air segar, serta kandungan Vitamin C yang melimpah untuk kekebalan tubuh.
+                  The fruit is at its optimal ripeness level, rich in fresh water hydration, and packed with Vitamin C for immune system support.
                 </p>
                 <div className="p-2 bg-light rounded border border-success-subtle">
-                  <small className="fw-bold text-dark d-block"><i className="fa-solid fa-utensils text-success me-1"></i> Rekomendasi Sajian Kuliner:</small>
-                  <small className="text-muted">• Langsung dikonsumsi segar setelah dicuci bersih.</small><br />
-                  <small className="text-muted">• Sangat cocok sebagai racikan utama Rujak Colek atau Asinan Buah.</small><br />
-                  <small className="text-muted">• Campuran salad buah segar atau dijadikan manisan.</small>
+                  <small className="fw-bold text-dark d-block"><i className="fa-solid fa-utensils text-success me-1"></i> Recommended Culinary Preparations:</small>
+                  <small className="text-muted">• Consume fresh immediately after washing thoroughly. </small><br />
+                  <small className="text-muted">• Very suitable as the main ingredient in Rujak Colek or Asinan Buah.</small><br />
+                  <small className="text-muted">• Mixed into fresh fruit salad or made into preserves.</small>
                 </div>
               </div>
             );
@@ -92,11 +91,11 @@ const App = () => {
               <div className="card border-warning bg-light-warning shadow-sm p-3 mt-3">
                 <h6 className="fw-bold text-warning-emphasis mb-2"><i className="fa-solid fa-triangle-exclamation me-2"></i> Risiko Konsumsi & Tips Pemeraman</h6>
                 <p className="small text-muted mb-2">
-                  <strong>Risiko:</strong> Jambu mentah memiliki kadar zat tanin yang tinggi, memicu rasa kelat ekstrem yang berpotensi meningkatkan asam lambung atau memicu sakit perut bagi pencernaan sensitif.
+                  <strong>Risk:</strong> Raw water apples have a high tannin content, triggering an extreme bitter taste that may increase stomach acid or cause stomach pain in sensitive individuals.
                 </p>
                 <div className="p-2 bg-light rounded border border-warning-subtle">
-                  <small className="fw-bold text-dark d-block"><i className="fa-solid fa-wand-magic-sparkles text-warning me-1"></i> Tips Pematangan Alami (Pemeraman):</small>
-                  <small className="text-muted">Jambu air bersifat non-klimakterik. Namun, proses pelunakan dan pengurangan rasa kelat bisa dipicu dengan menyimpan jambu mentah di dalam kantong kertas tertutup bersama pisang atau alpukat matang selama 1-2 hari guna mengumpulkan konsentrasi gas etilen alami.</small>
+                  <small className="fw-bold text-dark d-block"><i className="fa-solid fa-wand-magic-sparkles text-warning me-1"></i> Tips for Natural Ripening (Storage):</small>
+                  <small className="text-muted">Water apples are non-climacteric fruits. However, the softening process and reduction of bitterness can be triggered by storing raw water apples in a paper bag together with ripe bananas or avocados for 1-2 days to collect natural ethylene gas.</small>
                 </div>
               </div>
             );
@@ -128,14 +127,14 @@ const App = () => {
           ]);
 
         } else {
-          alert("Gagal melakukan prediksi: " + data.error);
+          alert("Failed to perform prediction: " + data.error);
           setResultLabel("ERROR");
           setTextColorClass("text-danger fw-bold");
         }
       })
       .catch(error => {
         console.error("Error:", error);
-        alert("Gagal tersambung ke server Ngrok backend mase. Pastikan cell Colab kamu tetap RUNNING!");
+        alert("Failed to connect to Ngrok backend server. Please ensure your Colab cell remains RUNNING!");
         setResultLabel("FAILED");
         setTextColorClass("text-danger fw-bold");
       });
