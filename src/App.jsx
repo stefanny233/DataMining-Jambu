@@ -330,7 +330,7 @@ const App = () => {
       {/* Team Profile Section */}
       <div className="container my-5 py-3" id="team-section">
         <h4 className="text-center fw-bold mb-2">Our Development Team</h4>
-        <p className="text-center text-muted small mb-5">Analisis kontribusi pengerjaan framework deteksi dan arsitektur sistem</p>
+        <p className="text-center text-muted small mb-5">Analysis of contribution to the development of the detection framework and system architecture</p>
         <div className="row justify-content-center g-4">
           <div className="col-md-5">
             <div className="card card-custom p-4 h-100 team-card">
@@ -341,7 +341,7 @@ const App = () => {
                 <div className="col-sm-7">
                   <h5 className="fw-bold mb-1 text-dark">Stefanny</h5>
                   <p className="text-success small fw-semibold mb-3">AI Developer & Frontend Engineer</p>
-                  <p className="text-muted small mb-0" style={{ fontSize: '0.85rem' }}>Mengintegrasikan sistem model backend-to-frontend, serta merancang visualisasi UI/UX framework.</p>
+                  <p className="text-muted small mb-0" style={{ fontSize: '0.85rem' }}>Integrating the backend-to-frontend model system, and designing UI/UX framework visualizations.</p>
                 </div>
               </div>
               <hr className="text-muted opacity-25 my-3" />
@@ -367,7 +367,7 @@ const App = () => {
                 <div className="col-sm-7">
                   <h5 className="fw-bold mb-1 text-dark">Ivana Azra Bawafie</h5>
                   <p className="text-success small fw-semibold mb-3">Data Scientist & Model Specialist</p>
-                  <p className="text-muted small mb-0" style={{ fontSize: '0.85rem' }}>Mengolah citra dataset, melatih arsitektur jaringan saraf tiruan CNN, dan mengoptimalkan akurasi model.</p>
+                  <p className="text-muted small mb-0" style={{ fontSize: '0.85rem' }}>Processing the image dataset, training a CNN artificial neural network architecture, and optimizing model accuracy.</p>
                 </div>
               </div>
               <hr className="text-muted opacity-25 my-3" />
