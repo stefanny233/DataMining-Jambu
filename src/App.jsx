@@ -168,7 +168,7 @@ const App = () => {
               Detection of Water Apple Ripeness Using CNN Engine
             </h1>
             <p className="lead text-muted mb-4" style={{ textAlign: 'left' }}>
-              An automated post-harvest sorting system classifying Ripe, Raw, and Rotten states of Water Apple (Jambu Air) based on computer vision deep learning model.
+              An automated post-harvest sorting system classifying Ripe, Raw, and Rotten states of Water Apple based on computer vision deep learning model.
             </p>
             <div className="d-flex gap-3 align-items-center mb-4">
               <input type="file" id="imageInput" accept="image/*" style={{ display: 'none' }} onChange={handleFileChange} />
